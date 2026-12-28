@@ -1025,3 +1025,8 @@ tr:nth-child(even) td {
 .dh-blog .dh-tel{flex:0 0 auto}
 @media (max-width:420px){.dh-blog .dh-cta{flex-wrap:wrap}.dh-blog .dh-cta .bt-go,.dh-blog .dh-tel{flex:1 1 100%}}
 @media (min-width:768px){.dh-blog .bt-wrap{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.dh-blog .bt-title{font-size:2rem}.dh-blog .dh-photo img{max-width:360px}}
+
+/* 28 ธ.ค. 69 (อ.สั่ง): ลิงก์ในเนื้อหาบทความ โหมดมืด — เฉพาะหน้าที่มี Topbar .dh-blog · :where = น้ำหนักต่ำ ไม่ทับ .rl-box / inline */
+:where([data-theme="dark"] .dh-blog ~ *) a:not([class]){color:#60a5fa}
+:where([data-theme="dark"] .dh-blog ~ *) a:not([class]):hover{color:#93c5fd}
+:where([data-theme="dark"] .dh-blog ~ *) .cta-inline a.btn-primary{color:#60a5fa}
