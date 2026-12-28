@@ -5,22 +5,22 @@
   <script>(function(){var s=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',s);})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#1e40af">
-  <meta name="description" content="DSR คืออะไร วิธีคำนวณ DSR ด้วยตัวเอง + เกณฑ์ DSR ของ 12 ธนาคารไทย (SCB KBank BBL KTB BAY TTB GSB GHB) ปี 2569 พร้อมตัวอย่าง 3 เคส">
-  <meta name="keywords" content="DSR คืออะไร, คำนวณ DSR, เกณฑ์ DSR ธนาคาร, DSR กู้บ้าน, Debt Service Ratio">
+  <meta name="description" content="DSR คือสัดส่วนหนี้ที่ต้องผ่อนต่อเดือนเทียบกับรายได้ ดูสูตรคำนวณเอง ตัวอย่างสมมติ 3 เคส เหตุผลที่แต่ละธนาคารใช้เกณฑ์ไม่เท่ากัน และ 3 ทางลด DSR ก่อนยื่นกู้บ้าน">
+  <meta name="keywords" content="DSR คืออะไร, คำนวณ DSR, วิธีคำนวณ DSR, เกณฑ์ DSR ธนาคาร, DSR กู้บ้าน, Debt Service Ratio">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="นายธนาคารประจำบ้าน">
-  <meta property="og:title" content="DSR คืออะไร? วิธีคำนวณ + เกณฑ์ผ่านกู้ 12 ธนาคารในปี 2569">
-  <meta property="og:description" content="เข้าใจ DSR ใน 6 นาที + คำนวณด้วยสูตรเดียว + เกณฑ์ของ 12 ธนาคาร + วิธีลด DSR ถ้าเกิน">
+  <meta property="og:title" content="DSR คืออะไร? วิธีคำนวณเอง + ตัวอย่าง 3 เคสก่อนยื่นกู้บ้าน">
+  <meta property="og:description" content="DSR คือสัดส่วนหนี้ที่ต้องผ่อนต่อเดือนเทียบกับรายได้ ดูสูตรคำนวณเอง ตัวอย่างสมมติ 3 เคส เหตุผลที่แต่ละธนาคารใช้เกณฑ์ไม่เท่ากัน และ 3 ทางลด DSR ก่อนยื่นกู้บ้าน">
   <meta property="og:url" content="https://ninethanakarn.com/blog/dsr-calculator-guide.html">
   <meta property="og:image" content="https://ninethanakarn.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="th_TH">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="DSR คืออะไร? วิธีคำนวณ + เกณฑ์ผ่านกู้ 12 ธนาคาร">
-  <meta name="twitter:description" content="เข้าใจ DSR ใน 6 นาที + ตัวอย่าง 3 เคส + วิธีลด DSR">
+  <meta name="twitter:title" content="DSR คืออะไร? วิธีคำนวณเอง + ตัวอย่าง 3 เคสก่อนยื่นกู้บ้าน">
+  <meta name="twitter:description" content="DSR คือสัดส่วนหนี้ที่ต้องผ่อนต่อเดือนเทียบกับรายได้ ดูสูตรคำนวณเอง ตัวอย่างสมมติ 3 เคส เหตุผลที่แต่ละธนาคารใช้เกณฑ์ไม่เท่ากัน และ 3 ทางลด DSR ก่อนยื่นกู้บ้าน">
   <meta name="twitter:image" content="https://ninethanakarn.com/og-image.png">
-  <title>DSR คืออะไร? วิธีคำนวณ + เกณฑ์ผ่านกู้ 12 ธนาคารในปี 2569 — นายธนาคารประจำบ้าน</title>
+  <title>DSR คืออะไร? วิธีคำนวณเอง + ตัวอย่าง 3 เคสก่อนยื่นกู้บ้าน — นายธนาคารประจำบ้าน</title>
   <link rel="stylesheet" href="/condo/assets/style.css">
   <style>
     .article { max-width: 760px; margin: 0 auto; }
@@ -157,12 +157,12 @@ document.addEventListener('click', function(e){
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "DSR คืออะไร? วิธีคำนวณ + เกณฑ์ผ่านกู้ 12 ธนาคารในปี 2569",
-  "description": "DSR คืออะไร วิธีคำนวณ DSR ด้วยตัวเอง + เกณฑ์ DSR ของ 12 ธนาคารไทย (SCB KBank BBL KTB BAY TTB GSB GHB) ปี 2569 พร้อมตัวอย่าง 3 เคส",
+  "headline": "DSR คืออะไร? วิธีคำนวณเอง + ตัวอย่าง 3 เคสก่อนยื่นกู้บ้าน",
+  "description": "DSR คือสัดส่วนหนี้ที่ต้องผ่อนต่อเดือนเทียบกับรายได้ ดูสูตรคำนวณเอง ตัวอย่างสมมติ 3 เคส เหตุผลที่แต่ละธนาคารใช้เกณฑ์ไม่เท่ากัน และ 3 ทางลด DSR ก่อนยื่นกู้บ้าน",
   "mainEntityOfPage": "https://ninethanakarn.com/blog/dsr-calculator-guide.html",
   "image": "https://ninethanakarn.com/og-image.png",
   "datePublished": "2026-05-19",
-  "dateModified": "2026-07-10",
+  "dateModified": "2026-12-28",
   "inLanguage": "th",
   "author": {
     "@type": "Person",
@@ -176,7 +176,7 @@ document.addEventListener('click', function(e){
   }
 }
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://ninethanakarn.com/"},{"@type":"ListItem","position":2,"name":"บทความ","item":"https://ninethanakarn.com/blog/"},{"@type":"ListItem","position":3,"name":"DSR คืออะไร? วิธีคำนวณ + เกณฑ์ผ่านกู้ 12 ธนาคารในปี 2569","item":"https://ninethanakarn.com/blog/dsr-calculator-guide.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://ninethanakarn.com/"},{"@type":"ListItem","position":2,"name":"บทความ","item":"https://ninethanakarn.com/blog/"},{"@type":"ListItem","position":3,"name":"DSR คืออะไร? วิธีคำนวณเอง + ตัวอย่าง 3 เคสก่อนยื่นกู้บ้าน","item":"https://ninethanakarn.com/blog/dsr-calculator-guide.html"}]}</script>
 <!-- WEB01: จำที่มาของผู้เข้าชม + ติด token ท้ายข้อความ prefill ปุ่ม LINE (SPEC-source-tracking-prefill.md) -->
 <script>
 (function(){
@@ -259,8 +259,8 @@ document.addEventListener('click', function(e){
     <div class="bt-wrap">
       <div class="bt-main">
         <nav class="bt-crumb" aria-label="breadcrumb"><a href="/blog/">บทความ</a> › <span>DSR คืออะไร</span></nav>
-        <h1 class="bt-title">DSR คืออะไร? วิธีคำนวณ + เกณฑ์ผ่านกู้ 12 ธนาคารในปี 2569</h1>
-        <div class="bt-meta"><span>📅 อัพเดท 18 พฤษภาคม 2569</span><span>⏱️ อ่าน 6 นาที</span></div>
+        <h1 class="bt-title">DSR คืออะไร? วิธีคำนวณเอง + ตัวอย่าง 3 เคสก่อนยื่นกู้บ้าน</h1>
+        <div class="bt-meta"><span>📅 อัพเดท 28 ธันวาคม 2569</span><span>⏱️ อ่าน 6 นาที</span></div>
       </div>
       <div class="dh-photo"><img src="/images/blog-topbar-advisor-v2-2026-10-27.webp" alt="อ.ธรรศ ที่ปรึกษาทางการเงิน นายธนาคารประจำบ้าน" width="430" height="345"></div>
       <div class="dh-adv">
@@ -282,7 +282,7 @@ document.addEventListener('click', function(e){
 
         <h2 id="what">1. DSR คืออะไร?</h2>
         <p>
-          <strong>DSR (Debt Service Ratio)</strong> คือ "อัตราส่วนภาระหนี้ต่อรายได้" — ตัวเลขเดียวที่ทุกธนาคารใช้พิจารณาก่อนอนุมัติสินเชื่อบ้าน
+          <strong>DSR (Debt Service Ratio)</strong> คือ "อัตราส่วนภาระหนี้ต่อรายได้" — ตัวเลขหลักตัวหนึ่งที่ธนาคารใช้ประกอบการพิจารณาสินเชื่อบ้าน
         </p>
         <p>
           พูดง่ายๆ คือ ธนาคารอยากรู้ว่า <strong>"เงินเดือนของคุณ จะเหลือพอผ่อนบ้านไหม"</strong> หลังจากหักภาระหนี้อื่นๆ (บัตรเครดิต รถ สินเชื่อส่วนบุคคล) ออกแล้ว
@@ -292,79 +292,79 @@ document.addEventListener('click', function(e){
         </p>
 
         <blockquote>
-          <strong>หลักการของธนาคาร:</strong> ลูกค้าที่ DSR ต่ำ = เสี่ยงต่ำ → อนุมัติง่าย · ลูกค้าที่ DSR สูง = เสี่ยงสูงผ่อนไม่ไหว → ปฏิเสธหรือลดวงเงิน
+          <strong>หลักการของธนาคาร:</strong> DSR ต่ำ แปลว่ายังมีรายได้เหลือรองรับค่างวดใหม่ · DSR สูง แปลว่าเสี่ยงผ่อนไม่ไหว ธนาคารอาจลดวงเงินหรือปฏิเสธ
         </blockquote>
 
         <h2 id="formula">2. สูตรคำนวณ DSR</h2>
-        <p>สูตรง่ายๆ ที่ทุกธนาคารใช้เหมือนกัน:</p>
+        <p>สูตรหลักที่ใช้กัน:</p>
 
         <div class="formula">
-          <strong>DSR (%) = (ภาระผ่อนรวมต่อเดือน ÷ รายได้สุทธิต่อเดือน) × 100</strong>
+          <strong>DSR (%) = (ภาระผ่อนรวมต่อเดือน ÷ รายได้ต่อเดือน) × 100</strong>
         </div>
 
         <h3>"ภาระผ่อนรวม" คือนับอะไรบ้าง?</h3>
         <ul>
-          <li>ค่างวดบัตรเครดิต (minimum payment ของทุกใบ)</li>
+          <li>ภาระบัตรเครดิต (คิดเองให้เริ่มจากยอดขั้นต่ำของทุกใบ แต่ละธนาคารมีวิธีคิดของตัวเอง)</li>
           <li>ค่างวดสินเชื่อส่วนบุคคล (P-loan)</li>
           <li>ค่างวดรถยนต์ / มอเตอร์ไซค์</li>
           <li>ค่างวดบ้าน/คอนโดที่ผ่อนอยู่ปัจจุบัน (ถ้ามี)</li>
           <li>ค่างวดบ้านใหม่ที่กำลังจะกู้ (ต้องบวกเข้าด้วย)</li>
         </ul>
 
-        <h3>"รายได้สุทธิ" คือ?</h3>
+        <h3>"รายได้ต่อเดือน" ใช้ตัวไหน?</h3>
         <ul>
-          <li>เงินเดือนหลังหักภาษี + ประกันสังคม</li>
-          <li>+ รายได้ประจำอื่น (ค่าคอม · OT ที่สม่ำเสมอ · เงินปันผลที่มีหลักฐาน)</li>
-          <li>— ไม่นับรายได้ครั้งเดียว เช่น โบนัส (ธนาคารมอง conservative)</li>
+          <li>คิดเองให้ปลอดภัย ใช้เงินเดือนหลังหักภาษีและประกันสังคม บางธนาคารอาจใช้รายได้ก่อนหัก ให้ถามก่อนยื่น</li>
+          <li>รายได้ประจำอื่นที่มีหลักฐาน เช่น ค่าคอมมิชชัน หรือ OT ที่สม่ำเสมอ อาจนับได้เพียงบางส่วน</li>
+          <li>รายได้ครั้งเดียว เช่น โบนัส อย่าเพิ่งนับ (<a href="/blog/income-not-counted-by-bank-home-loan.html">รายได้แบบไหนที่ธนาคารไม่นับ</a>)</li>
         </ul>
 
-        <h2 id="criteria">3. เกณฑ์ DSR ของ 12 ธนาคารในไทย</h2>
-        <p>เกณฑ์ DSR ที่แต่ละธนาคารใช้ในปี 2569 (พฤษภาคม):</p>
-
+        <h2 id="criteria">3. DSR เท่าไหร่ถึงกู้ได้? ทำไมไม่มีเลขเดียว</h2>
+        <p>ไม่มีตัวเลขเดียวที่ใช้ได้กับทุกคนและทุกธนาคาร เอกสารถาม-ตอบของ ธปท. ปี 2566 อธิบายว่า ผู้ให้กู้ส่วนใหญ่กำหนดค่า DSR ต่างกันตาม <strong>กลุ่มรายได้</strong> หรือ <strong>คุณภาพลูกหนี้</strong> อยู่แล้ว และคนรายได้น้อยควรเหลือเงินหลังจ่ายหนี้เป็นสัดส่วนที่สูงกว่า</p>
+        <p>ดังนั้นตาราง "ธนาคารไหนรับ DSR กี่เปอร์เซ็นต์" ที่เห็นทั่วไป ใช้ตัดสินเคสของตัวเองไม่ได้ สิ่งที่ควรถามเจ้าหน้าที่สินเชื่อก่อนยื่นมี 4 ข้อ:</p>
         <ul>
-          <li><strong>SCB / KBank / BBL:</strong> DSR ≤ 60% — เกณฑ์มาตรฐาน เหมาะกับลูกค้าทั่วไป</li>
-          <li><strong>KTB / BAY:</strong> DSR ≤ 65% — ผ่อนปรนกว่านิดหน่อย</li>
-          <li><strong>TTB:</strong> DSR ≤ 60% — เน้นลูกค้าที่มีบัญชีเงินเดือนกับ TTB จะได้รับการพิจารณาดี</li>
-          <li><strong>GSB (ออมสิน):</strong> DSR ≤ 70% — ผ่อนปรนสุด เหมาะกับข้าราชการ/พนักงานรัฐ</li>
-          <li><strong>GHB (อาคารสงเคราะห์):</strong> DSR ≤ 70% — เน้นลูกค้าซื้อบ้านหลังแรก มีโปรดอกพิเศษ</li>
+          <li>รายได้ระดับเรา ธนาคารใช้เพดาน DSR เท่าไหร่</li>
+          <li>นับรายได้ส่วนไหนบ้าง และนับเต็มหรือบางส่วน</li>
+          <li>คิดภาระบัตรเครดิตจากยอดขั้นต่ำ ยอดคงค้าง หรือวงเงิน</li>
+          <li>คำนวณค่างวดบ้านใหม่ด้วยดอกเบี้ยเท่าไหร่ (บางแห่งใช้สูงกว่าดอกเบี้ยช่วงโปรโมชัน)</li>
         </ul>
 
         <blockquote>
-          <strong>หมายเหตุ:</strong> เกณฑ์ DSR เป็นเพียงเงื่อนไขขั้นต่ำ ธนาคารจะดูปัจจัยอื่นด้วย เช่น เครดิตบูโร · อาชีพ · ระยะเวลาทำงาน · ประวัติการผ่อน
+          <strong>หมายเหตุ:</strong> DSR เป็นเพียงด่านหนึ่ง ธนาคารดูปัจจัยอื่นด้วย เช่น เครดิตบูโร · อาชีพ · ระยะเวลาทำงาน · ประวัติการผ่อน
         </blockquote>
 
         <h2 id="cases">4. ตัวอย่างคำนวณ 3 เคส</h2>
+        <p>ทั้ง 3 เคสเป็นตัวเลขสมมติเพื่อฝึกคำนวณ ไม่ใช่ผลพิจารณาของธนาคารใด</p>
 
-        <h3>เคส 1: พนักงานเงินเดือน DSR ดี (ผ่านง่าย)</h3>
+        <h3>เคส 1: ภาระเดิมไม่มาก</h3>
         <p>
           คุณ A เงินเดือน 50,000 บาท · ผ่อนรถ 8,000/เดือน · บัตรเครดิต 2,000/เดือน · ต้องการกู้บ้าน ผ่อน 12,000/เดือน
         </p>
         <ul>
           <li>ภาระผ่อนรวม = 8,000 + 2,000 + 12,000 = <strong>22,000 บาท</strong></li>
           <li>DSR = (22,000 / 50,000) × 100 = <strong>44%</strong></li>
-          <li>✅ <strong>ผ่านทุกธนาคาร</strong> — DSR ต่ำกว่าเกณฑ์ทุกแห่ง</li>
+          <li>หลังจ่ายหนี้ทุกก้อนเหลือ 28,000 บาท ขั้นต่อไปคือเช็กเครดิตบูโรและเอกสารรายได้</li>
         </ul>
 
-        <h3>เคส 2: มีหนี้บัตรเยอะ DSR ขอบเกณฑ์ (เสี่ยง)</h3>
+        <h3>เคส 2: มีหนี้บัตรหลายใบ</h3>
         <p>
           คุณ B เงินเดือน 40,000 บาท · บัตรเครดิต 5 ใบ ผ่อนรวม 12,000/เดือน · ผ่อนรถ 7,000/เดือน · ต้องการกู้บ้าน ผ่อน 8,000/เดือน
         </p>
         <ul>
           <li>ภาระผ่อนรวม = 12,000 + 7,000 + 8,000 = <strong>27,000 บาท</strong></li>
           <li>DSR = (27,000 / 40,000) × 100 = <strong>67.5%</strong></li>
-          <li>⚠️ <strong>ผ่านเฉพาะ GSB และ GHB</strong> — ธนาคารอื่น (DSR ≤ 60-65%) ปฏิเสธ</li>
-          <li>💡 <strong>แนะนำ:</strong> ปิดบัตรเครดิตบางใบก่อน → DSR ลดลง</li>
+          <li>⚠️ หลังจ่ายหนี้ทุกก้อนเหลือ 13,000 บาท มีโอกาสถูกลดวงเงินหรือปฏิเสธ</li>
+          <li>💡 <strong>แนะนำ:</strong> ถ้าปิดบัตรจนภาระบัตรเหลือ 6,000 บาท DSR จะเหลือ 52.5% (21,000 ÷ 40,000)</li>
         </ul>
 
-        <h3>เคส 3: DSR เกินเกณฑ์ (ปฏิเสธทุกธนาคาร)</h3>
+        <h3>เคส 3: หนี้หนักเกินกว่าจะเพิ่มงวดบ้าน</h3>
         <p>
           คุณ C เงินเดือน 35,000 บาท · บัตรเครดิต 15,000/เดือน · ผ่อนรถ 8,000/เดือน · ต้องการกู้บ้าน ผ่อน 7,000/เดือน
         </p>
         <ul>
           <li>ภาระผ่อนรวม = 15,000 + 8,000 + 7,000 = <strong>30,000 บาท</strong></li>
           <li>DSR = (30,000 / 35,000) × 100 = <strong>85.7%</strong></li>
-          <li>❌ <strong>ปฏิเสธทุกธนาคาร</strong> — DSR สูงเกิน 70% ทุกที่</li>
-          <li>💡 <strong>แนะนำ:</strong> รวมหนี้บัตร → ลดค่างวดเหลือ ~6,300/เดือน → DSR ลดเหลือ ~60% → ผ่านเกณฑ์</li>
+          <li>❌ หลังจ่ายหนี้ทุกก้อนเหลือ 5,000 บาท ยังไม่ควรยื่น ต้องลดภาระเดิมก่อน</li>
+          <li>💡 <strong>แนะนำ:</strong> สมมติรวมหนี้บัตรแล้วภาระส่วนนี้เหลือ 6,300 บาท DSR จะเหลือราว 61% (21,300 ÷ 35,000) ดีขึ้นแต่ยังตึง ควรลดหนี้รถหรือเลือกบ้านที่ค่างวดต่ำลงด้วย</li>
         </ul>
 
         <div class="cta-inline">
@@ -375,7 +375,7 @@ document.addEventListener('click', function(e){
           </a>
         </div>
 
-        <h2 id="fix">5. ถ้า DSR สูงเกินเกณฑ์ ทำยังไง?</h2>
+        <h2 id="fix">5. ถ้า DSR สูง ทำยังไง?</h2>
         <p>มี 3 ทางเลือกหลักในการลด DSR ก่อนกู้บ้าน:</p>
 
         <h3>ทาง 1: ปิดหนี้บัตรเครดิตบางใบ</h3>
@@ -385,7 +385,7 @@ document.addEventListener('click', function(e){
 
         <h3>ทาง 2: รวมหนี้ (Debt Consolidation)</h3>
         <p>
-          เปลี่ยนหนี้บัตรเครดิตหลายใบดอก 16-25% → สินเชื่อก้อนเดียวดอก 8% · ค่างวดต่อเดือนลดลง · DSR ลดลง · เหมาะกับคนที่มีหนี้เยอะแต่ยังไม่มีเงินก้อนปิด
+          รวมหนี้บัตรและสินเชื่อส่วนบุคคลหลายก้อนเป็นก้อนเดียวที่ค่างวดต่อเดือนต่ำลง · DSR ลดลง · แต่ถ้าผ่อนนานขึ้น ดอกเบี้ยรวมอาจไม่ลด ต้องคิดทั้งสองด้าน (<a href="/blog/debt-consolidation-monthly-payment.html">รวมหนี้แล้วค่างวดลดจริงไหม</a>)
         </p>
 
         <h3>ทาง 3: เพิ่มรายได้</h3>
@@ -394,24 +394,26 @@ document.addEventListener('click', function(e){
         </p>
 
         <blockquote>
-          <strong>คำแนะนำของ อ.ธรรศ:</strong> ลูกค้าส่วนใหญ่ที่มาปรึกษา นายธนาคารประจำบ้าน มี DSR สูง 65-80% — เราช่วยวางแผน <em>"ปิดหนี้ก่อนยื่นกู้"</em> โดยใช้ทั้ง 3 ทางผสมกัน เคสที่ DSR ลด ≥ 10 percentage points ภายใน 3-6 เดือน เป็นเรื่องปกติ
+          <strong>คำแนะนำของ อ.ธรรศ:</strong> อย่าเพิ่งยื่นกู้ถ้ายังไม่ได้คำนวณ DSR ของตัวเอง วางแผน <em>"ปิดหนี้ก่อนยื่นกู้"</em> โดยใช้ 3 ทางนี้ผสมกัน แล้วคำนวณใหม่ทุกครั้งที่ปิดหนี้ได้หนึ่งก้อน
         </blockquote>
 
         <h2>สรุป</h2>
         <ul>
-          <li>DSR คืออัตราส่วนภาระหนี้ต่อรายได้ — ตัวเลขเดียวที่ทุกธนาคารดู</li>
-          <li>สูตร: <strong>(ภาระผ่อนรวม ÷ รายได้สุทธิ) × 100</strong></li>
-          <li>เกณฑ์: 60% (SCB/KBank/BBL/TTB) · 65% (KTB/BAY) · 70% (GSB/GHB)</li>
-          <li>DSR เกินเกณฑ์ → ปิดหนี้ · รวมหนี้ · เพิ่มรายได้</li>
+          <li>DSR คืออัตราส่วนภาระหนี้ต่อรายได้ เป็นตัวเลขหลักตัวหนึ่งที่ธนาคารดู</li>
+          <li>สูตร: <strong>(ภาระผ่อนรวม ÷ รายได้ต่อเดือน) × 100</strong></li>
+          <li>เกณฑ์ต่างกันตามธนาคาร ระดับรายได้ และคุณภาพลูกหนี้ ถามเจ้าหน้าที่ก่อนยื่น</li>
+          <li>DSR สูง → ปิดหนี้ · รวมหนี้ · เพิ่มรายได้</li>
         </ul>
 
         <div class="cta-inline">
-          <h3 style="margin-top: 0;">💬 อยากกู้บ้านแต่ DSR เกินเกณฑ์?</h3>
-          <p style="margin-bottom: 1rem;">ทีมนายธนาคารประจำบ้าน ช่วยวางแผนปิดหนี้/รวมหนี้ · เลือกธนาคารที่อนุมัติได้ · ปรึกษาฟรี ไม่มีค่าใช้จ่าย</p>
+          <h3 style="margin-top: 0;">💬 อยากกู้บ้านแต่ DSR สูง?</h3>
+          <p style="margin-bottom: 1rem;">ทีมนายธนาคารประจำบ้าน ช่วยดูตัวเลขและวางแผนปิดหนี้/รวมหนี้ก่อนยื่นกู้ · ปรึกษาฟรี ไม่มีค่าใช้จ่าย · การอนุมัติเป็นดุลยพินิจของธนาคาร</p>
           <a href="https://line.me/R/ti/p/@ninethanakarn" class="btn btn-line" target="_blank" rel="noopener" style="display: inline-block; max-width: 100%; white-space: normal;">
             💬 ปรึกษา → LINE @ninethanakarn
           </a>
         </div>
+
+        <p style="font-size:0.85rem;color:var(--muted,#9ca3af);">ที่มา: ธปท. "คำถาม-คำตอบ เรื่อง มาตรการแก้ปัญหาหนี้ครัวเรือนอย่างยั่งยืน" (ก.ค. 2566) ข้อ 24 <a href="https://www.bot.or.th/content/dam/bot/documents/th/news-and-media/news/2023/news-20230721-qa.pdf" target="_blank" rel="noopener nofollow">bot.or.th</a> (เข้าถึง 28 ธ.ค. 2569) · ตัวอย่างคำนวณเป็นตัวเลขสมมติ</p>
 
       </div>
     </div>
