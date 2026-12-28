@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <script>(function(){var s=localStorage.getItem('theme')||'dark';document.documentElement.setAttribute('data-theme',s);})();</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1e40af">
+  <meta name="description" content="ธนาคารมักคิดวงเงินจากราคาที่ต่ำกว่าระหว่างราคาซื้อขายกับราคาประเมิน ส่วนที่ขาดผู้ซื้อต้องหาเอง ดูตัวอย่างคำนวณ วิธีรับมือ และสิ่งที่ควรเช็กก่อนวางเงินจองบ้านหรือคอนโดมือ 1">
+  <meta name="keywords" content="ราคาประเมินต่ำกว่าราคาซื้อ, แบงก์ประเมินบ้านต่ำ, ส่วนต่างราคาประเมิน, LTV, กู้ร่วมราคาประเมิน">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="นายธนาคารประจำบ้าน">
+  <meta property="og:title" content="แบงก์ประเมินบ้านต่ำกว่าราคาซื้อ ต้องจ่ายส่วนต่างเองไหม? เช็กก่อนจองบ้าน-คอนโดมือ 1 (2570)">
+  <meta property="og:description" content="ธนาคารมักคิดวงเงินจากราคาที่ต่ำกว่าระหว่างราคาซื้อขายกับราคาประเมิน ส่วนที่ขาดผู้ซื้อต้องหาเอง ดูตัวอย่างคำนวณ วิธีรับมือ และสิ่งที่ควรเช็กก่อนวางเงินจองบ้านหรือคอนโดมือ 1">
+  <meta property="og:url" content="https://ninethanakarn.com/blog/bank-appraisal-lower-than-price.html">
+  <meta property="og:image" content="https://ninethanakarn.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="th_TH">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="แบงก์ประเมินบ้านต่ำกว่าราคาซื้อ ต้องจ่ายส่วนต่างเองไหม? เช็กก่อนจองบ้าน-คอนโดมือ 1 (2570)">
+  <meta name="twitter:description" content="ธนาคารมักคิดวงเงินจากราคาที่ต่ำกว่าระหว่างราคาซื้อขายกับราคาประเมิน ส่วนที่ขาดผู้ซื้อต้องหาเอง ดูตัวอย่างคำนวณ วิธีรับมือ และสิ่งที่ควรเช็กก่อนวางเงินจองบ้านหรือคอนโดมือ 1">
+  <meta name="twitter:image" content="https://ninethanakarn.com/og-image.png">
+  <title>แบงก์ประเมินบ้านต่ำกว่าราคาซื้อ ต้องจ่ายส่วนต่างเองไหม? เช็กก่อนจองบ้าน-คอนโดมือ 1 (2570) — นายธนาคารประจำบ้าน</title>
+  <link rel="stylesheet" href="/condo/assets/style.css">
+  <style>
+    .article { max-width: 760px; margin: 0 auto; }
+    .article h2 { font-size: 1.5rem; margin: 2rem 0 1rem; line-height: 1.4; }
+    .article h3 { font-size: 1.2rem; margin: 1.5rem 0 0.75rem; line-height: 1.4; color: #60a5fa; }
+    .article p { font-size: 1rem; line-height: 1.8; margin-bottom: 1rem; }
+    .article ul, .article ol { padding-left: 1.5rem; margin-bottom: 1rem; }
+    .article li { line-height: 1.8; margin-bottom: 0.4rem; }
+    .article strong { color: #fbbf24; }
+    .article table { width: 100%; min-width: 0; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: 0.95rem; }
+    .article th, .article td { border: 1px solid var(--border, rgba(255,255,255,0.15)); padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; line-height: 1.6; }
+    .article th { background: var(--bg-subtle, rgba(255,255,255,0.05)); font-weight: 600; }
+    .article th, .article td { overflow-wrap: anywhere; word-break: break-word; }
+    @media (max-width: 600px) { .article table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; } .article table thead, .article table tbody { display: table; width: 100%; } .article th, .article td { font-size: 0.88rem; padding: 0.5rem; } }
+    .article-meta { font-size: 0.85rem; color: var(--muted, #9ca3af); margin-bottom: 1.5rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+    .cta-inline { background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(30, 64, 175, 0.05)); border: 1px solid rgba(59, 130, 246, 0.3); border-radius: 12px; padding: 1.5rem; margin: 2rem 0; text-align: center; }
+    .step-box { background: var(--bg-subtle, rgba(255,255,255,0.03)); border: 1px solid var(--border, rgba(255,255,255,0.1)); border-left: 3px solid #fbbf24; border-radius: 0 8px 8px 0; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+    .warn-box { background: rgba(249, 115, 22, 0.08); border: 1px solid rgba(249, 115, 22, 0.4); border-radius: 8px; padding: 1rem 1.25rem; margin: 1.25rem 0; }
+    .tldr { background: rgba(59, 130, 246, 0.08); border: 1px solid rgba(59, 130, 246, 0.35); border-radius: 12px; padding: 1rem 1.25rem; margin: 0 0 1.5rem; }
+    .tldr ul { margin-bottom: 0; }
+  </style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EKC3DMS6P5"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-EKC3DMS6P5');
+</script>
+<!-- Conversion events: click โทร / click LINE -->
+<script>
+document.addEventListener('click', function(e){
+  var a = e.target && e.target.closest ? e.target.closest('a') : null;
+  if(!a || typeof gtag !== 'function') return;
+  var h = a.getAttribute('href') || '';
+  if(h.indexOf('tel:') === 0){ gtag('event','click_tel',{link_url:h}); }
+  else if(h.indexOf('line.me') !== -1 || h.indexOf('lin.ee') !== -1){ gtag('event','click_line',{link_url:h}); }
+}, true);
+</script>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1569572607963764');
+fbq('track', 'PageView');
+document.addEventListener('click', function(e){
+  var a = e.target && e.target.closest ? e.target.closest('a') : null;
+  if(!a || typeof fbq !== 'function') return;
+  var h = a.getAttribute('href') || '';
+  if(h.indexOf('tel:') === 0){ fbq('track','Contact',{contact_method:'tel'}); }
+  else if(h.indexOf('line.me') !== -1 || h.indexOf('lin.ee') !== -1){ fbq('track','Contact',{contact_method:'line'}); }
+}, true);
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1569572607963764&ev=PageView&noscript=1"/></noscript>
+
+<!-- Structured Data: FinancialService -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  "name": "นายธนาคารประจำบ้าน",
+  "alternateName": "Mr. Home Banker",
+  "legalName": "บริษัท ทัช เรียลเอสเตท จำกัด",
+  "url": "https://ninethanakarn.com/",
+  "logo": "https://ninethanakarn.com/logo1.png",
+  "image": "https://ninethanakarn.com/og-image.png",
+  "description": "ที่ปรึกษาทางการเงิน ปิดหนี้ / รวมหนี้ก่อนยื่นกู้ · บ้านมือ 1 สำหรับอยู่อาศัย · คอนโดมือ 1 เพื่อการลงทุน · บริหารงานเช่า / เช่าซื้อ–ผ่อนตรง · ปรึกษาฟรี",
+  "telephone": "+66-2-334-0940",
+  "email": "ninethanakarn@gmail.com",
+  "taxID": "0135562017937",
+  "foundingDate": "2019",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "55/15 หมู่บ้านพฤกษา 40 หมู่ที่ 3 ตำบลคลองสาม",
+    "addressLocality": "อำเภอคลองหลวง",
+    "addressRegion": "ปทุมธานี",
+    "postalCode": "12120",
+    "addressCountry": "TH"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+    "opens": "09:00",
+    "closes": "17:00"
+  },
+  "sameAs": ["https://line.me/R/ti/p/@ninethanakarn", "https://www.youtube.com/@ninethanakarn", "https://www.facebook.com/ninethanakarn1", "https://www.instagram.com/ninethanakarn.touch", "https://www.tiktok.com/@ninethanakarn", "https://x.com/ninethanakarn"]
+}
+</script>
+<link rel="canonical" href="https://ninethanakarn.com/blog/bank-appraisal-lower-than-price.html">
+<!-- Structured Data: BlogPosting -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "แบงก์ประเมินบ้านต่ำกว่าราคาซื้อ ต้องจ่ายส่วนต่างเองไหม? เช็กก่อนจองบ้าน-คอนโดมือ 1 (2570)",
+  "description": "ธนาคารมักคิดวงเงินจากราคาที่ต่ำกว่าระหว่างราคาซื้อขายกับราคาประเมิน ส่วนที่ขาดผู้ซื้อต้องหาเอง ดูตัวอย่างคำนวณ วิธีรับมือ และสิ่งที่ควรเช็กก่อนวางเงินจองบ้านหรือคอนโดมือ 1",
+  "mainEntityOfPage": "https://ninethanakarn.com/blog/bank-appraisal-lower-than-price.html",
+  "image": "https://ninethanakarn.com/og-image.png",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "inLanguage": "th",
+  "author": {
+    "@type": "Person",
+    "name": "อ.ธรรศ",
+    "url": "https://ninethanakarn.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "นายธนาคารประจำบ้าน",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ninethanakarn.com/logo1.png"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "หาคนกู้ร่วม ช่วยให้ได้วงเงินเพิ่มไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ช่วยในส่วนที่ติดเรื่องรายได้ เพราะธนาคารนับรายได้รวมกัน แต่วงเงินยังติดเพดานจากราคาประเมินเหมือนเดิม ถ้าติดที่ราคาประเมิน การกู้ร่วมไม่ได้แก้ตรงนั้น (อ่าน กู้ร่วมซื้อบ้าน ใครกู้ร่วมได้)"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ขอให้ธนาคารประเมินใหม่ได้ไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "สอบถามธนาคารได้ แต่ละแห่งมีขั้นตอนต่างกัน และอาจมีค่าใช้จ่ายเพิ่ม ถ้ามีข้อมูลราคาซื้อขายบ้านใกล้เคียงที่สูงกว่า เตรียมไปคุยได้"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ราคาประเมินของกรมธนารักษ์ ใช้แทนราคาประเมินธนาคารได้ไหม",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ไม่ได้ ราคาประเมินทางราชการใช้คิดค่าธรรมเนียมและภาษีที่กรมที่ดิน ธนาคารใช้ผลประเมินของตัวเองในการให้วงเงิน"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "หน้าแรก", "item": "https://ninethanakarn.com/"}, {"@type": "ListItem", "position": 2, "name": "บทความ", "item": "https://ninethanakarn.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "แบงก์ประเมินบ้านต่ำกว่าราคาซื้อ ต้องจ่ายส่วนต่างเองไหม? เช็กก่อนจองบ้าน-คอนโดมือ 1", "item": "https://ninethanakarn.com/blog/bank-appraisal-lower-than-price.html"}]}</script>
+<!-- WEB01: จำที่มาของผู้เข้าชม + ติด token ท้ายข้อความ prefill ปุ่ม LINE (SPEC-source-tracking-prefill.md) -->
+<script>
+(function(){
+  var TTL = 30*864e5, OA = '%40ninethanakarn';
+  var q = new URLSearchParams(location.search);
+  function ls(k){ try{ return localStorage.getItem(k)||''; }catch(e){ return ''; } }
+  function save(k,v){ if(v){ try{ localStorage.setItem(k,v); }catch(e){} } }
+  // ชื่อแคมเปญจะไปอยู่ในข้อความไลน์ + regex ฝั่ง worker → ต้องล้างเหลือ [a-z0-9_-] ยาวไม่เกิน 24
+  function clean(v){ return String(v||'').toLowerCase().replace(/[^a-z0-9_-]+/g,'-')
+                       .replace(/^-+/,'').slice(0,24).replace(/-+$/,''); }
+  // เก็บ raw ไว้ด้วย key ชุดเดียวกับที่ /dsr/ (WEB03) ใช้อยู่ — ฟอร์ม DSR จะได้ค่าข้ามหน้าด้วย
+  save('ntk_gclid', q.get('gclid')||q.get('gbraid')||q.get('wbraid'));
+  save('ntk_utm_source', q.get('utm_source'));
+  save('ntk_utm_campaign', q.get('utm_campaign'));
+
+  function detect(){
+    var us = (q.get('utm_source')||'').toLowerCase();
+    var ref = (document.referrer||'').toLowerCase();
+    if(q.get('gclid')||q.get('gbraid')||q.get('wbraid')||us.indexOf('google')!==-1) return 'G';
+    if(q.get('fbclid')||/facebook|^fb$|instagram|^ig$|meta/.test(us)
+       ||ref.indexOf('facebook.')!==-1||ref.indexOf('instagram.')!==-1) return 'FB';
+    if(us.indexOf('tiktok')!==-1||ref.indexOf('tiktok.')!==-1) return 'TT';
+    if(/google\.|bing\.|search\.yahoo|duckduckgo\./.test(ref)) return 'ORG';
+    return null;                          // ไม่รู้ที่มา (รวมการเดินภายในเว็บ) → ไม่ทับค่าที่จำไว้
+  }
+
+  var st = null;
+  try{ st = JSON.parse(ls('ntk_src')||'null'); }catch(e){}
+  if(st && Date.now()-st.t > TTL) st = null;
+  var found = detect();
+  if(found){
+    // เก็บแคมเปญคู่กับที่มาในก้อนเดียว → หมดอายุพร้อมกัน ไม่มีทางจับคู่ที่มา/แคมเปญข้ามรอบ
+    st = {s:found, c:(found==='ORG' ? '' : clean(q.get('utm_campaign'))), t:Date.now()};
+    try{ localStorage.setItem('ntk_src', JSON.stringify(st)); }catch(e){}
+  }
+  var SRC  = (st && st.s) || null;
+  // ค่าที่เก็บก่อน 7 ก.ย. ไม่มี c → ได้ '' → token รูปแบบเดิม · ORG ไม่พ่วงแคมเปญ (กันไว้ทั้งตอนเขียนและตอนอ่าน)
+  var CAMP = (st && st.s !== 'ORG' && st.c) || '';
+
+  window.NTK_SRC_CODE = SRC;
+  window.NTK_CAMP = CAMP;                 // /dsr/ อ่านค่านี้ไปประกอบ token ของปุ่มผลประเมินเอง
+  window.NTK_TAG = SRC ? ' ['+SRC+(CAMP ? ':'+CAMP : '')+']' : '';
+  if(!SRC) return;                        // ไม่มี token = ไม่แตะอะไรเลย = พฤติกรรมเดิมทุกอย่าง
+
+  var p = location.pathname, MSG = 'สนใจสอบถามข้อมูลเพิ่มเติม';
+  if(p.indexOf('/debt/')===0)              MSG = 'สนใจปรึกษาเรื่องปิดหนี้ / รวมหนี้';
+  else if(p.indexOf('/condo/')===0)        MSG = 'สนใจปรึกษาเรื่องคอนโดลงทุน';
+  else if(p.indexOf('/home/')===0)         MSG = 'สนใจปรึกษาเรื่องกู้ซื้อบ้าน';
+  else if(p.indexOf('/rent-to-own/')===0)  MSG = 'สนใจปรึกษาเรื่องเช่าซื้อ / ผ่อนตรง';
+  else if(p.indexOf('/loan/')===0 || p.indexOf('/dsr/')===0) MSG = 'สนใจปรึกษาเรื่องสินเชื่อบ้าน';
+
+  document.addEventListener('click', function(e){
+    var el = e.target && e.target.nodeType===1 ? e.target : (e.target && e.target.parentElement);
+    var a = el && el.closest ? el.closest('a[href*="line.me"], a[href*="lin.ee"]') : null;
+    if(!a || a.hasAttribute('data-no-ref')) return;   // data-no-ref = ปุ่มที่มีข้อความของตัวเอง ห้ามทับ
+    a.href = 'https://line.me/R/oaMessage/'+OA+'/?'+encodeURIComponent(MSG+window.NTK_TAG);
+  }, true);
+})();
+</script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="/" aria-label="กลับหน้าหลัก" style="display:flex;align-items:center;flex-shrink:0;"><img src="/logo1.png" alt="นายธนาคารประจำบ้าน" class="header-logo" style="cursor:pointer;"></a>
+      <div class="header-brand">
+        <div class="header-brand-name">นายธนาคารประจำบ้าน</div>
+        <div class="header-brand-tagline">ที่ปรึกษาทางการเงินมืออาชีพ · 7+ ปี</div>
+      </div>
+      <a href="index.html" class="header-back">← บทความ</a>
+      <button class="theme-toggle" aria-label="Toggle dark mode" onclick="toggleTheme()">
+        <span class="theme-icon theme-icon-dark">🌙</span>
+        <span class="theme-icon theme-icon-light">☀️</span>
+      </button>
+    </div>
+  </header>
+
+  <style>@media (max-width:420px){.dh .bt-go{font-size:15px;padding-left:.75rem;padding-right:.75rem}}</style>
+  <section class="bt dh dh-blog">
+    <div class="bt-wrap">
+      <div class="bt-main">
+        <nav class="bt-crumb" aria-label="breadcrumb"><a href="/blog/">บทความ</a> › <span>บ้านมือ 1</span></nav>
+        <h1 class="bt-title">แบงก์ประเมินบ้านต่ำกว่าราคาซื้อ ต้องจ่ายส่วนต่างเองไหม? <span style="white-space:nowrap">เช็กก่อนจอง</span>บ้าน-คอนโดมือ 1 (2570)</h1>
+        <div class="bt-meta"><span>📅 อัพเดท 28 ธันวาคม 2569</span><span>⏱️ อ่าน 7 นาที</span></div>
+      </div>
+      <div class="dh-photo"><img src="/images/blog-topbar-advisor-v2-2026-10-27.webp" alt="อ.ธรรศ ที่ปรึกษาทางการเงิน นายธนาคารประจำบ้าน" width="430" height="345"></div>
+      <div class="dh-adv">
+        <img src="/images/blog-topbar-avatar-2026-10-27.webp" alt="" width="52" height="52">
+        <div><b>ดูแลโดย อ.ธรรศ · นายธนาคารประจำบ้าน</b><small>ที่ปรึกษาทางการเงิน ตั้งแต่ปี 2562</small></div>
+      </div>
+      <div class="dh-cta" style="flex-wrap:wrap">
+        <a class="bt-go" href="/dsr/"><span style="display:block;width:100%;white-space:normal;text-align:center">✓ <span style="white-space:nowrap">ประเมินโอกาส</span><wbr><span style="white-space:nowrap">รวมหนี้</span><wbr><span style="white-space:nowrap">ก่อนยื่นกู้</span> ฟรี <span style="white-space:nowrap">ประมาณ 2 นาที</span></span></a>
+        <a class="dh-tel dh-ask" href="https://line.me/R/ti/p/@ninethanakarn" target="_blank" rel="noopener" style="background:#06c755;border-color:#06c755;color:#fff;box-shadow:0 6px 16px rgba(6,199,85,.32)">สอบถามแนวทาง ›</a>
+        <small style="flex:1 1 100%;display:block;font-size:.8rem;line-height:1.4;opacity:.85;margin-top:2px">ประมาณการเบื้องต้น ไม่ใช่ผลพิจารณาสินเชื่อ</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="article">
+        <style>[data-theme="dark"] .article p a:not(.btn),[data-theme="dark"] .article li a:not(.btn),[data-theme="dark"] .article td a{color:#60a5fa}.article ul.chk{list-style:none;padding-left:0}.article ul.chk li{padding-left:1.7em;text-indent:-1.7em}@media(max-width:600px){.article table:not(.tbl-stack){display:table}.article table:not(.tbl-stack) thead{display:table-header-group}.article table:not(.tbl-stack) tbody{display:table-row-group}.article table.tbl-stack,.article table.tbl-stack tbody,.article table.tbl-stack tr,.article table.tbl-stack td{display:block;width:100%;box-sizing:border-box}.article table.tbl-stack{overflow:visible}.article table.tbl-stack thead{display:none}.article table.tbl-stack tr{border:1px solid var(--border,rgba(255,255,255,.15));border-radius:8px;margin-bottom:.9rem;overflow:hidden}.article table.tbl-stack td{border:0;border-top:1px solid var(--border,rgba(255,255,255,.1))}.article table.tbl-stack td:first-child{border-top:0;background:var(--bg-subtle,rgba(255,255,255,.05));font-weight:600}.article table.tbl-stack td[data-label]::before{content:attr(data-label);display:block;font-size:.8rem;font-weight:400;color:var(--muted,#9ca3af);margin-bottom:.2rem}}</style>
+        <div class="tldr">
+          <strong>สรุปสั้น:</strong>
+          <ul>
+            <li>ธนาคารมักคิดวงเงินจาก <strong>ราคาที่ต่ำกว่า ระหว่างราคาซื้อขายกับราคาประเมิน</strong> ส่วนที่ขาด <strong>ผู้ซื้อต้องหามาเอง</strong></li>
+            <li>คนที่มีหนี้บัตรหรือหนี้รถอยู่แล้วจะเจอหนักกว่า เพราะเงินสำรองน้อย และถ้ากดบัตรมาโปะส่วนต่าง ภาระหนี้จะเพิ่มก่อนธนาคารพิจารณา</li>
+            <li>หาคนมากู้ร่วมช่วยเรื่องรายได้ได้ แต่ <strong>ไม่ได้ทำให้ราคาประเมินสูงขึ้น</strong></li>
+            <li>ก่อนวางเงินจอง ควรรู้ 3 ตัวเลข: ภาระหนี้ต่อเดือน · วงเงินที่น่าจะไหว · เงินสดที่ต้องมีถ้าประเมินได้ต่ำ</li>
+          </ul>
+        </div>
+
+        <h2 id="s1">ราคาซื้อ ราคาประเมินธนาคาร ราคาประเมินทางราชการ ต่างกันยังไง</h2>
+        <table class="tbl-stack">
+          <thead><tr><th>ราคา</th><th>ใครกำหนด</th><th>ใช้ทำอะไร</th></tr></thead>
+          <tbody>
+            <tr><td>ราคาซื้อขาย</td><td data-label="ใครกำหนด">ผู้ซื้อกับผู้ขายตกลงกัน</td><td data-label="ใช้ทำอะไร">ราคาที่เขียนในสัญญาจะซื้อจะขาย</td></tr>
+            <tr><td>ราคาประเมินของธนาคาร</td><td data-label="ใครกำหนด">ผู้ประเมินที่ธนาคารใช้</td><td data-label="ใช้ทำอะไร">ใช้คิดวงเงินคู่กับราคาซื้อขาย ธนาคารมักใช้ตัวที่ต่ำกว่า เงื่อนไขต่างกันในแต่ละธนาคาร</td></tr>
+            <tr><td>ราคาประเมินทางราชการ</td><td data-label="ใครกำหนด">กรมธนารักษ์</td><td data-label="ใช้ทำอะไร">ใช้เป็นฐานคิดค่าธรรมเนียมโอนและภาษีบางรายการที่กรมที่ดิน ไม่ใช่ตัวที่ธนาคารใช้ให้วงเงิน</td></tr>
+          </tbody>
+        </table>
+        <p>สามตัวนี้ไม่จำเป็นต้องเท่ากัน และไม่มีตัวไหนบังคับว่าต้องเท่าราคาซื้อขาย</p>
+
+        <h2 id="s2">ทำไมธนาคารไม่ให้กู้เต็มราคาที่เราซื้อ</h2>
+        <p>ธปท. อธิบายว่าธนาคารมักกำหนดวงเงินให้ <strong>ต่ำกว่ามูลค่าหลักประกัน</strong> (Loan to Value หรือ LTV) ส่วนใหญ่อยู่ที่ประมาณ <strong>70–95%</strong> ของมูลค่าหลักประกัน เพื่อลดความเสี่ยงทั้งของธนาคารและผู้กู้ ส่วน LTV 100% ที่เห็นในข่าวเป็นเพียง <strong>เพดาน</strong> (ผ่อนเกณฑ์ชั่วคราวถึง 30 มิ.ย. 2570) ไม่ได้แปลว่าทุกคนจะได้เต็ม (<a href="/blog/home-transfer-fee-cut-ltv-2569.html">อ่านเรื่อง LTV 100%</a>)</p>
+        <p>วงเงินจริงจึงติดได้ 2 ด่าน คือ <strong>ราคาประเมินของบ้าน</strong> และ <strong>ความสามารถผ่อนของเรา</strong> ด่านแรกขึ้นกับตัวบ้าน ด่านที่สองเตรียมล่วงหน้าได้</p>
+
+        <h2 id="s3">ตัวอย่างสมมติ: ราคาประเมินต่ำกว่าราคาซื้อ 200,000 บาท</h2>
+        <p>สมมติ: บ้านราคาซื้อขาย 2,500,000 บาท ธนาคารให้วงเงิน 95% ของราคาประเมิน (ตัวเลขสมมติเพื่อให้เห็นภาพ วงเงินจริงแล้วแต่ธนาคารและโปรไฟล์ผู้กู้) ไม่รวมค่าใช้จ่ายวันโอน</p>
+        <table class="tbl-stack">
+          <thead><tr><th>รายการ</th><th>กรณี ก. ราคาประเมินเท่าราคาซื้อ</th><th>กรณี ข. ราคาประเมินต่ำกว่า 200,000</th></tr></thead>
+          <tbody>
+            <tr><td>ราคาซื้อขาย</td><td data-label="กรณี ก. ราคาประเมินเท่าราคาซื้อ">2,500,000</td><td data-label="กรณี ข. ราคาประเมินต่ำกว่า 200,000">2,500,000</td></tr>
+            <tr><td>ราคาประเมินของธนาคาร</td><td data-label="กรณี ก. ราคาประเมินเท่าราคาซื้อ">2,500,000</td><td data-label="กรณี ข. ราคาประเมินต่ำกว่า 200,000">2,300,000</td></tr>
+            <tr><td>วงเงินกู้ (95% ของราคาประเมิน)</td><td data-label="กรณี ก. ราคาประเมินเท่าราคาซื้อ">2,375,000</td><td data-label="กรณี ข. ราคาประเมินต่ำกว่า 200,000">2,185,000</td></tr>
+            <tr><td><strong>เงินที่ผู้ซื้อต้องจ่ายเอง</strong></td><td data-label="กรณี ก. ราคาประเมินเท่าราคาซื้อ"><strong>125,000</strong></td><td data-label="กรณี ข. ราคาประเมินต่ำกว่า 200,000"><strong>315,000</strong></td></tr>
+          </tbody>
+        </table>
+        <p>ราคาประเมินต่ำลง 200,000 แต่เงินที่ต้องหาเองเพิ่มขึ้น 190,000 บาท เกือบเท่ากันทั้งก้อน และยังไม่รวม <a href="/blog/first-home-cash-needed-before-transfer.html">ค่าใช้จ่ายวันโอนอีก 7 รายการ</a></p>
+
+        <h2 id="s4">ถ้าราคาประเมินออกมาต่ำ ทำอะไรได้บ้าง</h2>
+        <ol>
+          <li><strong>ขอให้ประเมินก่อนวางเงินก้อนใหญ่</strong> ถามธนาคารว่าประเมินราคาก่อนทำสัญญาได้ไหม ค่าประเมินเป็นค่าใช้จ่ายที่ผู้ขอสินเชื่ออาจต้องจ่ายตามที่ ธปท. ระบุ แต่มักคุ้มกว่าการเสียเงินจองหรือเงินทำสัญญาก้อนใหญ่ไปโดยไม่รู้ผล</li>
+          <li><strong>คุยต่อราคากับผู้ขาย</strong> ใช้ผลประเมินเป็นข้อมูลประกอบ บ้านมือสองคุยได้มากกว่าบ้านโครงการ</li>
+          <li><strong>ลองยื่นธนาคารอื่น</strong> แต่ละธนาคารใช้ผู้ประเมินและเกณฑ์ของตัวเอง ผลอาจต่างกัน (ยื่นทีละแห่ง อย่ายื่นพร้อมกันหลายที่ อ่าน <a href="/blog/no-credit-history-multiple-bank-applications.html">ยื่นหลายธนาคาร ทำไมไม่ช่วย</a>)</li>
+          <li><strong>เตรียมเงินสำรอง</strong> ถ้าต้องจ่ายส่วนต่างจริง อย่าใช้บัตรเครดิตหรือสินเชื่อส่วนบุคคลมาโปะ เพราะหนี้ก้อนใหม่จะไปเพิ่มภาระหนี้ต่อรายได้ และอาจทำให้สินเชื่อบ้านเองไม่ผ่าน</li>
+          <li><strong>อ่านสัญญาก่อนเซ็น</strong> ดูว่าสัญญาเขียนไว้ไหมว่า ถ้ากู้ได้ไม่พอหรือกู้ไม่ผ่าน เงินที่จ่ายไปแล้วจะเป็นยังไง</li>
+        </ol>
+
+        <h2 id="s5">มีหนี้อยู่ด้วย ต้องวางแผนส่วนต่างยังไง</h2>
+        <p>ตัวอย่างข้างบน กรณี ข. ต้องมีเงินสด 315,000 บาท ถ้าเงินเดือนถูกหนี้บัตรและหนี้รถกินไปเกือบหมด เงินก้อนนี้อาจเก็บไม่ทันวันโอน ลำดับที่ควรทำคือ</p>
+        <ol>
+          <li><strong>ดูหนี้ทุกก้อนก่อนเลือกบ้าน</strong> ว่าต่อเดือนผ่อนรวมเท่าไหร่ ก้อนไหนควรปิดหรือรวมก่อนยื่นกู้</li>
+          <li><strong>เลือกราคาบ้านให้พอดีกับภาระ</strong> ไม่เลือกบ้านก่อนแล้วค่อยหาทางกู้</li>
+          <li><strong>กันเงินสำรองส่วนต่างแยกไว้</strong> ไม่เอาไปรวมกับเงินดาวน์</li>
+        </ol>
+        <h3>ทีมนายธนาคารประจำบ้านช่วยตรงไหน</h3>
+        <ul>
+          <li>ดูภาระหนี้เทียบรายได้ และวางแผนว่าควรจัดการหนี้ก้อนไหนก่อน (<a href="/debt/">บริการปิดหนี้ / รวมหนี้ก่อนยื่นกู้</a>)</li>
+          <li>ช่วยเลือกโครงการที่ราคาเหมาะกับภาระ เทียบเงื่อนไขธนาคาร และเตรียมเอกสาร (<a href="/home/">บริการบ้านมือ 1 สำหรับอยู่อาศัย</a>)</li>
+          <li>ทีมรับดูแลเรื่องยื่นกู้เฉพาะโครงการที่เราเป็นตัวแทนขาย และต้องนัดเข้าชมโครงการผ่านทีมตั้งแต่ครั้งแรก</li>
+        </ul>
+        <p>ทีมกำหนดราคาประเมินหรือผลอนุมัติแทนธนาคารไม่ได้ แต่ช่วยให้รู้ก่อนจองว่าควรเตรียมเงินเผื่อเท่าไหร่</p>
+        <div class="cta-inline">
+          <h3 style="margin-top: 0; color: #fbbf24;">🧮 ภาระต่อเดือนของคุณอยู่โซนไหน</h3>
+          <p style="margin-bottom: 1rem;">อยากรู้ว่าก่อนจองบ้าน ภาระตอนนี้ยังไหวแค่ไหน ใส่ข้อมูลได้ที่ <a href="/dsr/">/dsr/</a> ประเมินภาระหนี้ก่อนยื่นกู้ ฟรี ประมาณ 2 นาที เป็นประมาณการเบื้องต้น ไม่ใช่ผลพิจารณาสินเชื่อ</p>
+          <a href="/dsr/" class="btn" style="display: inline-block; min-width: 200px; max-width: 100%; white-space: normal; background: #1877f2; color: #fff; box-shadow: 0 6px 16px rgba(24,119,242,.32);">🧮 ประเมินภาระหนี้ก่อนยื่นกู้ ฟรี →</a>
+        </div>
+        <div class="cta-inline">
+          <h3 style="margin-top: 0;">💬 อยากให้ทีมช่วยดูภาระของคุณ?</h3>
+          <p style="margin-bottom: 1rem;">ทักไลน์มาได้เลย ทีมยินดีช่วยดูให้ฟรีครับ — ไม่มีการการันตีผลอนุมัติ การพิจารณาเป็นดุลยพินิจของธนาคารแต่ละแห่ง แต่คุณจะรู้ว่าต้องแก้จุดไหนก่อน</p>
+          <a href="https://line.me/R/ti/p/@ninethanakarn" class="btn btn-line" target="_blank" rel="noopener" style="display: inline-block; max-width: 100%; white-space: normal;">💬 ปรึกษา → LINE @ninethanakarn</a>
+        </div>
+
+
+        <h2 id="s6">คำถามที่เจอบ่อย</h2>
+        <h3>หาคนกู้ร่วม ช่วยให้ได้วงเงินเพิ่มไหม?</h3>
+        <p>ช่วยในส่วนที่ติดเรื่องรายได้ เพราะธนาคารนับรายได้รวมกัน แต่วงเงินยังติดเพดานจากราคาประเมินเหมือนเดิม ถ้าติดที่ราคาประเมิน การกู้ร่วมไม่ได้แก้ตรงนั้น (อ่าน <a href="/blog/joint-home-loan-who-can-co-borrow.html">กู้ร่วมซื้อบ้าน ใครกู้ร่วมได้</a>)</p>
+        <h3>ขอให้ธนาคารประเมินใหม่ได้ไหม?</h3>
+        <p>สอบถามธนาคารได้ แต่ละแห่งมีขั้นตอนต่างกัน และอาจมีค่าใช้จ่ายเพิ่ม ถ้ามีข้อมูลราคาซื้อขายบ้านใกล้เคียงที่สูงกว่า เตรียมไปคุยได้</p>
+        <h3>ราคาประเมินของกรมธนารักษ์ ใช้แทนราคาประเมินธนาคารได้ไหม?</h3>
+        <p>ไม่ได้ ราคาประเมินทางราชการใช้คิดค่าธรรมเนียมและภาษีที่กรมที่ดิน ธนาคารใช้ผลประเมินของตัวเองในการให้วงเงิน</p>
+        <p style="font-size:0.85rem;color:var(--muted,#9ca3af);">บทความเพื่อการศึกษา ไม่ใช่การรับรองผลอนุมัติ การพิจารณาสินเชื่อเป็นดุลยพินิจของธนาคารแต่ละแห่ง ตัวเลขในตารางเป็นตัวอย่างสมมติ</p>
+        <p style="font-size:0.85rem;color:var(--muted,#9ca3af);">ที่มา (เข้าถึง 28 ธ.ค. 2569): ธปท. หน้าความรู้ "สินเชื่อเพื่อที่อยู่อาศัย" <a href="https://www.bot.or.th/th/satang-story/managing-debt/mortgage-loan.html" target="_blank" rel="noopener nofollow">bot.or.th</a> · ธปท. ข่าวฉบับที่ 19/2569 "แบงก์ชาติต่ออายุมาตรการ LTV ออกไปอีก 1 ปี สิ้นสุดวันที่ 30 มิ.ย. 2570" (14 พ.ค. 2569) <a href="https://www.bot.or.th/th/news-and-media/news/news-20260514.html" target="_blank" rel="noopener nofollow">bot.or.th</a></p>
+
+
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="star-divider"><span>★</span></div>
+  </div>
+
+  <section class="section" style="background: var(--bg-subtle);">
+    <div class="container">
+      <h2 class="section-title">บทความที่เกี่ยวข้อง</h2>
+      <div style="display: grid; gap: 1rem; max-width: 800px; margin: 0 auto;">
+        <a href="first-home-cash-needed-before-transfer.html" style="display: block; padding: 1.25rem; background: var(--bg-subtle, rgba(255,255,255,0.03)); border: 1px solid var(--border, rgba(255,255,255,0.1)); border-radius: 8px; text-decoration: none; color: inherit;">
+          <span style="color: #60a5fa; font-size: 0.8rem; font-weight: 600;">🏠 บ้านมือ 1</span>
+          <div style="font-weight: 700; margin-top: 0.4rem;">ซื้อบ้านมือ 1 ต้องมีเงินเก็บเท่าไหร่? 7 ค่าใช้จ่ายที่ต้องเตรียมก่อนวันโอน (2569)</div>
+        </a>
+        <a href="transfer-day-land-office-checklist.html" style="display: block; padding: 1.25rem; background: var(--bg-subtle, rgba(255,255,255,0.03)); border: 1px solid var(--border, rgba(255,255,255,0.1)); border-radius: 8px; text-decoration: none; color: inherit;">
+          <span style="color: #60a5fa; font-size: 0.8rem; font-weight: 600;">🏠 บ้านมือ 1</span>
+          <div style="font-weight: 700; margin-top: 0.4rem;">ซื้อบ้าน-คอนโดมือ 1 วันโอนต้องพกอะไร? เช็กลิสต์ตั้งแต่กู้ผ่านถึงได้กุญแจ (2570)</div>
+        </a>
+        <a href="close-debt-before-loan.html" style="display: block; padding: 1.25rem; background: var(--bg-subtle, rgba(255,255,255,0.03)); border: 1px solid var(--border, rgba(255,255,255,0.1)); border-radius: 8px; text-decoration: none; color: inherit;">
+          <span style="color: #60a5fa; font-size: 0.8rem; font-weight: 600;">💳 ปิดหนี้</span>
+          <div style="font-weight: 700; margin-top: 0.4rem;">ปิดหนี้ก่อนยื่นกู้บ้าน: ทำไม + ยังไง + ใช้เวลาเท่าไหร่ (2569)</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related links -->
+<section style="max-width:760px;margin:2rem auto;padding:0 20px;font-family:'IBM Plex Sans Thai','Prompt',sans-serif;">
+  <style>.rl-box{background:#f9fafb;border:1px solid #e5e7eb;border-radius:16px;padding:20px 22px;color:#111111}.rl-box a{color:#1d4ed8}.rl-box.rl-blue{background:#eff6ff;border-color:#bfdbfe}[data-theme="dark"] .rl-box{background:#1a1a1a;border-color:#2d2d2d;color:#f3f4f6}[data-theme="dark"] .rl-box a{color:#93c5fd}[data-theme="dark"] .rl-box.rl-blue{background:#0f1a2e;border-color:#1e3a8a}</style><div class="rl-box">
+    <div style="font-family:'Prompt',sans-serif;font-weight:600;margin-bottom:8px;">อ่านต่อ &amp; เครื่องมือที่เกี่ยวข้อง</div>
+    <ul style="margin:0;padding-left:1.3rem;line-height:2;"><li><a href="/debt/">คำนวณ DSR ฟรี + บริการรวมหนี้ไว้ในสินเชื่อบ้าน</a></li><li><a href="/home/">บ้านมือ 1 ในพอร์ต (ทุกผู้พัฒนา)</a></li><li><a href="/loan/">App คำนวณค่างวดสินเชื่อ (ฟรี)</a></li></ul>
+  </div>
+</section>
+<footer class="site-footer">
+    <div class="container">
+      <div><strong>นายธนาคารประจำบ้าน</strong> · Mr. Home Banker</div>
+      <div class="footer-contact">
+        <a href="https://line.me/R/ti/p/@ninethanakarn" target="_blank" rel="noopener">LINE: @ninethanakarn</a>
+        <a href="tel:023340940">📞 02-334-0940</a>
+        <a href="mailto:ninethanakarn@gmail.com">ninethanakarn@gmail.com</a>
+      </div>
+      <div class="footer-disclaimer">
+        © 2026 บริษัท ทัช เรียลเอสเตท จำกัด · ninethanakarn.com &#183; <a href="/privacy/" style="color:inherit;text-decoration:underline;">นโยบายความเป็นส่วนตัว</a> &#183; <a href="/terms/" style="color:inherit;text-decoration:underline;">ข้อกำหนดการใช้บริการ</a> &#183; <a href="/about/" style="color:inherit;text-decoration:underline;">เกี่ยวกับเรา</a> · บทความเพื่อการศึกษา ไม่ใช่คำแนะนำทางกฎหมายหรือการเงิน · ตัวอย่างคำนวณเป็นตัวเลขสมมติ อัตราจริงแล้วแต่ธนาคารและโปรไฟล์ผู้กู้ · กรุณา verify เงื่อนไขกับธนาคารโดยตรงก่อนตัดสินใจ
+      </div>
+    </div>
+  </footer>
+
+  <div class="sticky-cta">
+    <a href="https://line.me/R/ti/p/@ninethanakarn" class="btn btn-line" target="_blank" rel="noopener">💬 ปรึกษา → LINE</a>
+    <a href="tel:023340940" class="btn-phone-sm">📞</a>
+  </div>
+
+  <script>
+    function toggleTheme() {
+      var html = document.documentElement;
+      var current = html.getAttribute('data-theme') || 'dark';
+      var next = current === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    }
+    (function() {
+      var saved = localStorage.getItem('theme') || 'dark';
+      document.documentElement.setAttribute('data-theme', saved);
+    })();
+  </script>
+</body>
+</html>
